@@ -1,0 +1,22 @@
+royal-spin-godot/
+├── project.godot
+├── scenes/
+│   ├── MainMenu.tscn
+│   ├── WorldSelect.tscn
+│   ├── LevelSelect.tscn
+│   ├── GameBoard.tscn
+│   ├── WinScreen.tscn
+│   └── LoseScreen.tscn
+├── scripts/
+│   ├── GameManager.gd
+│   ├── Board.gd
+│   ├── Piece.gd
+│   ├── LevelManager.gd
+│   ├── SaveSystem.gd
+│   ├── MissionManager.gd
+│   └── UIManager.gd
+├── resources/
+│   ├── themes/
+│   └── pieces/
+└── data/
+    └── levels.json
